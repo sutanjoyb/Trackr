@@ -1,6 +1,6 @@
 # Trackr
 
-A Python CLI tool that fetches LinkedIn tech job listings and exports deduplicated results to Excel (`trackr_jobs.xlsx`).
+A Python CLI tool that fetches LinkedIn tech job listings and exports deduplicated results to Excel.
 
 ## Project Structure
 
