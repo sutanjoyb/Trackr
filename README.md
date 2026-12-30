@@ -6,12 +6,14 @@ A Python CLI tool that fetches LinkedIn tech job listings and exports deduplicat
 
 ```text
 Trackr/
+├── __pycache__/      # Python bytecode cache (gitignored)
 ├── .env              # Local configuration (gitignored)
 ├── .env.example      # Configuration template
 ├── .gitignore        # Excludes venv/, .env, *.xlsx, __pycache__/
+├── README.md
 ├── requirements.txt  # Python dependencies
 ├── trackr.py         # Main CLI script
-└── README.md
+└── venv/             # Virtual environment (gitignored)
 ```
 
 ## Setup
@@ -36,8 +38,6 @@ Trackr/
 
 ```bash
 python3 trackr.py
-python3 trackr.py --exp "0-2" --location "India" --batch-size 0
-python3 trackr.py --exp "0-2" --skip-details
 ```
 
 ## Output (`trackr_jobs.xlsx`)
